@@ -2,6 +2,8 @@
 #include "PkSolver.h"
 #include "SignalComputationUtils.h"
 
+#include <cstring>
+
 namespace BolusArrivalTime
 {
   using namespace SignalUtils;
